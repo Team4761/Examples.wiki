@@ -17,3 +17,11 @@ Sensors
 |--------|----------------------|
 | Gyro | 0 |
 | Distance Sensor | 2 |
+
+OI
+--
+| HID | Port |
+|-----|------|
+| Joystick 1 | 0 |
+| Joystick 2 | 1 |
+| Joystick Buttons | 2 |
