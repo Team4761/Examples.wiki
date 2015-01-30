@@ -24,4 +24,4 @@ OI
 |-----|------|
 | Joystick 1 | 0 |
 | Joystick 2 | 1 |
-| Joystick Buttons | 2 |
+| Control Board | 2 |
