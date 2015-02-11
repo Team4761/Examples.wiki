@@ -3,7 +3,7 @@ Robot Ports
 Ports of the Robot
 
 ###Ports
-|    |    |
+| Port | Hardware |
 |----|----|
 | PWM0|backRight |
 |1|backLeft|
@@ -13,10 +13,10 @@ Ports of the Robot
 |5| elevatorLift|
 |6|main conveyor|
 |7|arm conveyor|
-|numatic0|RCLift|
-|numatic1|RCLower|
-|numatic2|leftPlow|
-|numatic3|rightPlow|
+|pneumatic0|RCLift|
+|pneumatic1|RCLower|
+|pneumatic2|leftPlow|
+|pneumatic3|rightPlow|
 
 
 
