@@ -1,12 +1,10 @@
-Ports 'N More
-=============
-Technical information about the robot.
-
-2013
-----
+2013 Robot Ports
+================
 For the 2013 robot (frisbees).
 
-###Wheels
+Wheels
+------
+
 | Motor | Port Number |
 |-------|-------------|
 | Left Front Motor | 1 |
@@ -14,20 +12,10 @@ For the 2013 robot (frisbees).
 | Right Front Motor | 3 |
 | Right Rear Motor | 4 |
 
-###Sensors
+Sensors
+-------
+
 | Sensor | Analog Input Channel |
 |--------|----------------------|
 | Gyro | 0 |
 | Distance Sensor | 2 |
-
-2015
-----
-Todo: fill out
-
-OI
---
-| HID | Port |
-|-----|------|
-| Joystick 1 | 0 |
-| Joystick 2 | 1 |
-| Control Board | 2 |
