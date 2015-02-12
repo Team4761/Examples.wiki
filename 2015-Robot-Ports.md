@@ -1,9 +1,7 @@
-2015 Robot Ports
-================
 Hardware for the 2015 robot (recycling rush)
 
 Wheels
-------
+======
 
 | Port | Description |
 |-------|------|
@@ -13,7 +11,7 @@ Wheels
 | 3 | Front Left|
 
 Other Motors
-------------
+============
 
 | Port | Description |
 |------|-------------|
@@ -23,7 +21,7 @@ Other Motors
 | 7 | Elevator Conveyor Belt |
 
 Pneumatics
-----------
+==========
 
 | Port | Description |
 |------|-------------|
@@ -33,7 +31,7 @@ Pneumatics
 | Pneumatic 3 | Move Plow Right |
 
 Digital I/O
------------
+===========
 
 | Port | Action |
 |------|--------|
