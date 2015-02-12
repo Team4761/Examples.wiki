@@ -1,9 +1,7 @@
-2013 Robot Ports
-================
 For the 2013 robot (frisbees).
 
 Wheels
-------
+======
 
 | Motor | Port Number |
 |-------|-------------|
@@ -13,7 +11,7 @@ Wheels
 | Right Rear Motor | 4 |
 
 Sensors
--------
+=======
 
 | Sensor | Analog Input Channel |
 |--------|----------------------|
