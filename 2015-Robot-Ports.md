@@ -37,3 +37,10 @@ Digital I/O
 |------|--------|
 | 0 | RC Lifter Rotate In |
 | 1 | RC Lifter Rotate Out |
+
+Sensors
+=======
+
+| Sensor | I2C |  
+|--------|-----|
+| Gyro/Accelerometer | 0x68 |  
