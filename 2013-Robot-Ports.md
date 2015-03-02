@@ -15,5 +15,8 @@ Sensors
 
 | Sensor | Analog Input Channel |
 |--------|----------------------|
-| Gyro | 0 |
-| Distance Sensor | 2 |
+| Distance Sensor | 2 |  
+  
+| Sensor | I2C |  
+|--------|-----|
+| Gyro/Accelerometer | 0x68 |  
