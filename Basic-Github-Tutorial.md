@@ -46,7 +46,7 @@ Replace WHAT I JUST DID with what you just did. Make sure that your commit messa
 This command will make the commit on the local repository you have on your hard drive. Remember that no one else can see it yet!
 Finally to upload your code run  
 ```
-git push
+git push origin HEAD
 ```
 Your code is now on a branch that you named. Look for the branch on Github (under the repository you were in) and click the button that says submit a pull request.  
 After this get someone to check your code over and then hit the purple button that says merge with master.  
