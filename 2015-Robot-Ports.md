@@ -1,4 +1,4 @@
-Hardware for the 2015 robot (recycling rush)
+Hardware for the 2015 robot (recycle rush)
 
 Wheels
 ======
