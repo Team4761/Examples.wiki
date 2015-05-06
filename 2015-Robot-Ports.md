@@ -44,3 +44,11 @@ Sensors
 | Sensor | I2C |  
 |--------|-----|
 | Gyro/Accelerometer | 0x68 |  
+
+Joysticks/Button Board
+=====
+| HID | Port |
+|-----|------|
+| Joystick 1 | 0 |
+| Joystick 2 | 1 |
+| Control Board | 2 |
