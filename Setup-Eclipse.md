@@ -36,7 +36,7 @@ Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).` then
   
 The Jake Way
 -----------
-As far as I know I, Jake Kinsella, am the only one who uses the following method.  
+Here is Jake Kinsella's process: 
   
 1. **Clone the Repository** Run the command `git clone [CLONE_URL] in any directory that you want.
 2. **Create an Eclipse Project** Create an FRC Command Based Eclipse Project, and name it whatever you like.
