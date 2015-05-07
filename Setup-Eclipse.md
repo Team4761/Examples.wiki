@@ -35,10 +35,10 @@ Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).` then
 8. **Configure Eclipse for git.** Right click on your project and go to `Team > Share...`. Follow the steps in the wizard.  
   
 The Jake Way
------------
+------------
 Here is Jake Kinsella's process: 
-  
-1. **Clone the Repository** Run the command `git clone [CLONE_URL] in any directory that you want.
+
+1. **Clone the Repository** Run the command `git clone [CLONE_URL]` in any directory that you want.
 2. **Create an Eclipse Project** Create an FRC Command Based Eclipse Project, and name it whatever you like.
 3. **Get the Code** Copy the 'src' folder from the clone of the repository you did in step 1, and paste it into your new project, overwriting the old 'src' folder.
 4. **Prepare Your Changes** Whenever you have new changes copy the 'src' folder in your Eclipse project and paste it into your local repository.
