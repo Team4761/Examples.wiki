@@ -1,4 +1,4 @@
-For the 2013 robot (frisbees).
+For the 2013 robot (the small one with mecanum wheels).
 
 Wheels
 ======
@@ -12,11 +12,6 @@ Wheels
 
 Sensors
 =======
-
-| Sensor | Analog Input Channel |
-|--------|----------------------|
-| Distance Sensor | 2 |  
-  
 | Sensor | I2C |  
 |--------|-----|
 | Gyro/Accelerometer | 0x68 |  
