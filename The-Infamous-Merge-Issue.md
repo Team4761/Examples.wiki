@@ -1,6 +1,6 @@
 What is a Merge?
 ========
-A merge is Github's attempt to take the master branch and combine it with your new commits.  
+A merge is Git's attempt to take the master branch and combine it with your new commits.  
 A more in-depth explanation is [this](http://git-scm.com/docs/git-merge).  
 
 The Issue
