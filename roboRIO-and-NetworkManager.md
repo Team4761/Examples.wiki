@@ -1,4 +1,4 @@
-This article is a tutorial for connecting to the roboRIO using [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager). NetworkManager is wireless connection management tool for Linux and other Unix-like operating systems. The following was tested on Debian 9 (Stretch), and is reported to work on Ubuntu. Other operating systems *should* work if you have all your regular wireless setup working with NetworkManager.
+This article is a tutorial for connecting to the roboRIO using [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager). NetworkManager is wireless connection management tool for Linux and other Unix-like operating systems. The following was tested on Debian 9 (Stretch), and is reported to work on Ubuntu. Other operating systems *should* work if you have your regular wireless setup already working with NetworkManager.
 
 Initial Configuration
 ---
